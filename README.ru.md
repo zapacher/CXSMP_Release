@@ -1,4 +1,4 @@
-# CXSMP — CarX Street modification
+# CXSMP — CarX Street Modding Project
 
 [English](README.md) | [Русский](README.ru.md)
 
